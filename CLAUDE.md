@@ -61,7 +61,7 @@ e2e/                       # Playwright tests
 - **Testing:** Vitest + Playwright
 - **Monitoring:** Sentry
 - **Email:** Resend
-- **Hosting:** Hetzner Online (Helsinki), server operated by PRAGMA. Any deployment of this site that PRAGMA operates, on the Hetzner server or elsewhere after Vercel, names PRAGMA as operator and Hetzner Online as host in the legal notice (`src/app/legal/page.tsx`), and lists PRAGMA as processor in the privacy policy (`src/app/[lang]/privacy/page.tsx`, both languages); `src/app/legal/hosting.test.ts` checks it.
+- **Hosting:** Hetzner Online (Helsinki), server operated by PRAGMA. PRAGMA is the sole proprietorship of Romain Girardi, the data controller: one person, so no processing agreement between them. On ia-foi.fr, the legal notice (`src/app/legal/page.tsx`) names Hetzner Online as host and PRAGMA, Romain Girardi's sole proprietorship, as server operator; the privacy policy (`src/app/[lang]/privacy/page.tsx`, both languages) lists Hetzner Online as processor and does not list PRAGMA; `src/app/legal/hosting.test.ts` checks it (Romain, 07/11/2026). The rule covers ia-foi.fr only: any other site is decided when it goes online.
 
 ## Coding Conventions
 

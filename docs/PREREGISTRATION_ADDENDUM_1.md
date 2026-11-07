@@ -1,6 +1,6 @@
 # Addendum 1 au préenregistrement : version CNEF du questionnaire
 
-*À déposer sur OSF avec le préenregistrement, avant toute extraction de cohorte. Version du 5 novembre 2026. Cet addendum prime sur les sections 4.1, 4.3, 4.4, 6.1, 6.6 et 7 du préenregistrement pour ce qu'il modifie. À cette date, aucun test d'hypothèse n'a été conduit, aucune cohorte n'a été extraite et le tableau de bord public n'a publié aucun résultat (moins de 30 participants).*
+*À déposer sur OSF avec le préenregistrement, avant toute extraction de cohorte. Version du 7 novembre 2026. Cet addendum prime sur les sections 4.1, 4.3, 4.4, 6.1, 6.6 et 7 du préenregistrement pour ce qu'il modifie. À cette date, aucun test d'hypothèse n'a été conduit, aucune cohorte n'a été extraite et le tableau de bord public n'a publié aucun résultat (moins de 30 participants).*
 
 ## Ce qui change
 
@@ -18,9 +18,9 @@ Sur cette version :
 
 Ces reformulations valent en français. La page anglaise `/eng/cnef` garde la structure de la version CNEF et les libellés anglais de l'instrument, sauf pour `profil_statut` ; ses réponses portent le même marqueur et suivent la même règle.
 
-Le texte d'accueil de la porte change aussi, et la section 4.1 cite donc un texte qui n'est plus affiché. Il annonce que l'enquête sert à la rédaction d'une déclaration du CNEF et que le mouvement Tech & Foi en publiera les conclusions début 2027 ; il ne dit plus « sans prétention de représentativité ». Ce cadrage peut orienter les réponses (effet de demande), et il n'est pas comparable à celui de la porte générale. Le consentement de cette porte nomme désormais Tech & Foi (version 2.1).
+Le texte d'accueil de la porte change aussi, et la section 4.1 cite donc un texte qui n'est plus affiché. Il annonce que l'enquête s'inscrit dans la rédaction d'une déclaration du CNEF et que les réponses nourriront la réflexion du mouvement Tech & Foi, « qui publiera ses conclusions début 2027 » ; il ne dit plus « sans prétention de représentativité ». Ce cadrage peut orienter les réponses (effet de demande), et il n'est pas comparable à celui de la porte générale. Le consentement de cette porte nomme désormais Tech & Foi (version 2.1).
 
-**Rôle du CNEF.** Les sections 4.1 et 7 disent que le CNEF n'a pas participé à la conception de l'instrument et n'a exercé aucun contrôle sur elle. Pour la version CNEF, cela n'est plus exact : le CNEF a relu le questionnaire et demandé ces changements, qui ont été intégrés. Le plan d'analyse, les tests et la publication scientifique restent du seul ressort du chercheur.
+**Rôle du CNEF.** Deux phrases du préenregistrement ne sont plus exactes et se lisent désormais comme suit. Section 4.1, « Le CNEF n'est pas coauteur, n'a pas participé à la conception de l'instrument et ne reçoit que des résultats agrégés et anonymes » : le CNEF n'est pas coauteur ; partenaire de diffusion, il a relu le questionnaire et demandé une adaptation de la version posée à sa porte, que le chercheur a intégrée ; il ne reçoit que des résultats agrégés et anonymes. Section 7, « il n'a exercé aucun contrôle sur la conception de l'instrument, sur le plan d'analyse ni sur la publication des résultats, et n'a aucun droit de regard sur les analyses » : le CNEF a demandé l'adaptation de la version posée à sa porte ; il n'a exercé aucun contrôle sur le plan d'analyse, sur les tests ni sur la publication des résultats, et n'a aucun droit de regard sur les analyses. Les résultats de l'enquête sont publiés par le chercheur seul ; le mouvement Tech & Foi publie ses propres conclusions.
 
 ## Règle d'analyse
 
@@ -84,7 +84,3 @@ Le CNEF reçoit les résultats agrégés de sa seule porte, sous les mêmes règ
 - La collecte v2 a commencé le 7 septembre 2026, avant le dépôt, et les règles de cet addendum sont fixées pendant la collecte, sans qu'aucun résultat bivarié ait été calculé.
 - `analysis/confirmatory.py` a été modifié le 29 octobre 2026 (commit `6ffb4ac`), puis les 4 et 5 novembre 2026, pour les raisons décrites ci-dessus, avant tout dépôt et toute extraction.
 - La date butoir du 31 mars 2027 a été ajoutée le 5 novembre 2026.
-
-## Autres versions partenaires
-
-Toute autre version du questionnaire adaptée pour un partenaire de diffusion suit la règle de la version CNEF : ses réponses entrent dans la cohorte commune pour les seuls tests dont toutes les variables sont restées identiques, ou s'y ramènent sur l'échelle préenregistrée ; le partenaire reçoit les résultats agrégés de sa seule porte, sous les mêmes règles d'anonymat, sans comparaison avec les autres répondants. Un addendum au préenregistrement, qui donne pour cette version la liste des tests où ses réponses entrent, est déposé avant chaque extraction.

@@ -706,6 +706,16 @@ Wang, Y. Y., et Wang, Y. S. (2022). Development and validation of an artificial 
 
 Les dates ci-dessous ont été rétablies dans un ordre chronologique cohérent. Les versions antérieures de ce document mêlaient des dates de 2025 et de 2026 de façon contradictoire, dont une révision « v1.2.0 (2026-01-25) » antérieure à une révision « v1.1.0 (2025-01-25) ». La chronologie retenue est celle de l'historique du dépôt.
 
+### 7 novembre 2026, rôle du CNEF, texte d'accueil et hébergement
+
+**Rôle du CNEF.** L'addendum 1 corrige les deux phrases du préenregistrement sur le CNEF (sections 4.1 et 7) : partenaire de diffusion, le CNEF a demandé une adaptation de la version posée à sa porte ; il n'a exercé aucun contrôle sur le plan d'analyse, sur les tests ni sur la publication des résultats, que le chercheur publie seul.
+
+**Texte d'accueil de la porte CNEF.** Le mouvement Tech & Foi « publiera ses conclusions début 2027 », et non plus « les conclusions de cette enquête ». Le rapport PDF change de la même façon, en français et en anglais.
+
+**Versions partenaires.** La règle des deux cohortes vaut pour la seule version CNEF. Une autre version partenaire demandera sa propre décision et son propre addendum.
+
+**Hébergement.** PRAGMA est l'entreprise individuelle du responsable du traitement : il n'y a donc pas de contrat de sous-traitance entre eux, et la politique de confidentialité ne compte plus PRAGMA parmi les sous-traitants ni parmi les prestataires qui traitent des données hors de l'UE. Hetzner Online reste sous-traitant pour l'hébergement. Les mentions légales nomment PRAGMA, entreprise individuelle de Romain Girardi, comme exploitant du serveur.
+
 ### 5 novembre 2026, date butoir des tests
 
 Les huit tests sont conduits au plus tard le 31 mars 2027, sur les réponses enregistrées avant cette date si la cohorte de l'instrument gelé n'est pas complète, avec la puissance de chaque test à l'effectif atteint (`docs/PREREGISTRATION_ADDENDUM_1.md`). Le script calcule désormais cette puissance, que la section 4.4 du préenregistrement prévoyait déjà pour toute hypothèse sous-puissante.
@@ -738,8 +748,6 @@ L'audit du 3 novembre 2026 a porté sur le plan, le script, les textes publics e
 Les clés `_cnef_` sont exclues des agrégats publics, comme toute clé préfixée par `_`. Chaque réponse donnée par cette porte porte `metadata.wordingVariant = "cnef-2026-10"`.
 
 **Écart au préenregistrement.** C'est un écart au gel de l'instrument au tag `v2.0.1` (section 6.1) et à la description de la porte CNEF (section 4.1). Il touche H4 (pas de `theo_orientation` sur cette porte), H5 (statut dérivé), H7 (formulation de `profil_formation_theologique`), H8 (niveau ajouté puis recodé), le sous-score `sacredBoundaryCore` (`theo_inspiration`), le score de religiosité (CRS-5 reformulé) et la première analyse de sensibilité (pas de drapeau de désirabilité sociale). La règle d'analyse est dans `docs/PREREGISTRATION_ADDENDUM_1.md` : deux cohortes, l'une pour les tests de l'instrument gelé, l'autre pour H2, H6 et H8. Le CNEF reçoit les résultats agrégés de sa seule porte, sans comparaison avec les autres répondants.
-
-**Versions partenaires.** Toute autre version du questionnaire adaptée pour un partenaire de diffusion suit la même règle : ses réponses entrent dans la cohorte commune pour les seuls tests dont toutes les variables sont restées identiques, ou s'y ramènent sur l'échelle préenregistrée ; le partenaire reçoit les résultats agrégés de sa seule porte, sans comparaison avec les autres répondants ; un addendum au préenregistrement, qui donne pour cette version la liste des tests où ses réponses entrent, précède chaque extraction.
 
 **Hébergement.** L'application quitte Vercel pour un serveur Hetzner Online à Helsinki, exploité par PRAGMA (Monaco) ; mentions légales et politique de confidentialité à jour, image et composition dans `deploy/pragma/`.
 
