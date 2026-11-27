@@ -726,7 +726,7 @@ L'audit du 3 novembre 2026 a porté sur le plan, le script, les textes publics e
 
 **Analyse.** Deux cohortes remplacent la cohorte unique ; le script refuse un export incomplet, retient lui-même les réponses exploitables, applique la règle de l'omega, rapporte les décisions et la comparaison avec et sans drapeau, et retire de Holm une valeur p indéfinie. `analysis/comparability_v1_v2.py` produit la note v1 et v2. L'export de l'administration fournit désormais les colonnes du script, pour toutes les questions et toutes les lignes.
 
-**Confidentialité.** Effectifs publics arrondis à 5, rang empirique en déciles par version de l'instrument, seuil de 30 participants dans la fonction SQL et retrait de la clé publique (migration 014, à appliquer après le déploiement), résultats par porte pour le partenaire (`/api/results/partner`).
+**Confidentialité.** Effectifs publics arrondis à 5, rang empirique en déciles par version de l'instrument, seuil de 30 participants dans la fonction SQL et retrait de la clé publique (migration 014, appliquée le 18 novembre 2026), résultats par porte pour le partenaire (`/api/results/partner`).
 
 **Administration.** Filtre par porte d'entrée, moyennes de groupes masquées et verrou maintenu jusqu'à l'exécution du script.
 

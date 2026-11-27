@@ -1,6 +1,6 @@
 # Addendum 1 au préenregistrement : version CNEF du questionnaire
 
-*À déposer sur OSF avec le préenregistrement, avant toute extraction de cohorte. Version du 7 novembre 2026. Cet addendum prime sur les sections 4.1, 4.3, 4.4, 6.1, 6.6 et 7 du préenregistrement pour ce qu'il modifie. À cette date, aucun test d'hypothèse n'a été conduit, aucune cohorte n'a été extraite et le tableau de bord public n'a publié aucun résultat (moins de 30 participants).*
+*À déposer sur OSF avec le préenregistrement, avant toute extraction de cohorte. Version du 7 novembre 2026, complétée le 27 novembre 2026 pour dater l'application de la migration 014. Cet addendum prime sur les sections 4.1, 4.3, 4.4, 6.1, 6.6 et 7 du préenregistrement pour ce qu'il modifie. Au 7 novembre, aucun test d'hypothèse n'avait été conduit, aucune cohorte n'avait été extraite et le tableau de bord public n'avait publié aucun résultat (moins de 30 participants).*
 
 ## Ce qui change
 
@@ -71,7 +71,7 @@ Sans réponse marquée, ces deux cohortes sont les mêmes lignes et l'on retrouv
 
 ## Résultats publics et résultats remis au CNEF
 
-Les effectifs publiés sont arrondis à 5, ce qui empêche de lire une cellule masquée par différence. Le seuil de 30 participants est appliqué dans la fonction SQL, qui n'est plus accessible par la clé publique (migration 014). Le rang empirique du répondant repose sur des déciles arrondis au dixième, calculés parmi les personnes qui ont lu les mêmes questions, avec 30 personnes au moins par dimension. Les distributions publiques des items reformulés ne mélangent plus les deux libellés.
+Les effectifs publiés sont arrondis à 5, ce qui empêche de lire une cellule masquée par différence. Le seuil de 30 participants est appliqué dans la fonction SQL, qui n'est plus accessible par la clé publique depuis la migration 014, appliquée à la base le 18 novembre 2026 à 14 h 38 UTC. Le rang empirique du répondant repose sur des déciles arrondis au dixième, calculés parmi les personnes qui ont lu les mêmes questions, avec 30 personnes au moins par dimension. Depuis cette date, les distributions publiques des neuf items reformulés (les cinq du CRS-5, `theo_inspiration`, `profil_formation_theologique`, `profil_anciennete_foi` et `psych_anxiete_remplacement`) ne comptent que les réponses données sans le marqueur `cnef-2026-10`.
 
 Le CNEF reçoit les résultats agrégés de sa seule porte, sous les mêmes règles (k ≥ 5 par cellule, seuil de 30 participants, effectifs arrondis). Ces résultats sont descriptifs, ne comportent aucune comparaison avec les autres répondants et décrivent les participants, pas les évangéliques de France ; toute publication qui en est tirée doit le dire.
 
@@ -84,3 +84,4 @@ Le CNEF reçoit les résultats agrégés de sa seule porte, sous les mêmes règ
 - La collecte v2 a commencé le 7 septembre 2026, avant le dépôt, et les règles de cet addendum sont fixées pendant la collecte, sans qu'aucun résultat bivarié ait été calculé.
 - `analysis/confirmatory.py` a été modifié le 29 octobre 2026 (commit `6ffb4ac`), puis les 4 et 5 novembre 2026, pour les raisons décrites ci-dessus, avant tout dépôt et toute extraction.
 - La date butoir du 31 mars 2027 a été ajoutée le 5 novembre 2026.
+- Le tableau de bord public publie des résultats depuis que l'enquête a dépassé 30 participants, entre le 5 novembre (24 participants) et le 10 novembre 2026 (257). Mais la migration 014 n'a été appliquée que le 18 novembre 2026 à 14 h 38 UTC. Jusque-là, les distributions publiques des neuf items reformulés mélangeaient donc les deux libellés : le 18 novembre, avant l'application, le tableau affichait 350 répondants à `crs_intellect` pour 352 participants, et 40 après. Jusqu'à la même date, la clé publique pouvait appeler la fonction d'agrégation et y lire des effectifs non arrondis. Ces distributions sont descriptives et n'entrent dans aucun test.
